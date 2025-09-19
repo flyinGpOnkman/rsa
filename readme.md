@@ -31,7 +31,7 @@ Host nomduserveur
   AddKeysToAgent yes
 ```
 
-## 2) Ajouter la clé publique sur Proxmox
+## 2) Ajouter la clé publique sur serveur
 
 Sur le serveur linux:
 
